@@ -24,3 +24,7 @@ xcuserdata/
 DerivedData/
 build/
 .build/
+
+# Données locales du serveur et cache Python
+Serveur/positions.sqlite3*
+__pycache__/
